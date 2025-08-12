@@ -1,0 +1,26 @@
+@model List<Category>
+
+<h1 class="mb-4 text-center">Categories</h1>
+
+<div class="row">
+    @foreach (var category in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">@category.Name</h5>
+                    <p class="card-text">@category.Description</p>
+                    <a class="btn btn-outline-primary" asp-action="Details" asp-route-id="@category.Id">View Details</a>
+                    <a class="btn btn-success" asp-action="Edit" asp-route-id="@category.Id">Edit</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<div class="row">
+    <div class="col-md-12 text-center">
+        <h2>Ready to add a new category?</h2>
+        <a class="btn btn-success btn-xl" style="margin-top: 20px; padding: 15px 30px;" asp-action="Create">Create New Category</a>
+    </div>
+</div>

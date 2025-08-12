@@ -1,0 +1,369 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/obj/Debug/net9.0/scopedcss/projectbundle/Ecommerce.bundle.scp.css",
+      "PackagePath": "staticwebassets/Ecommerce.wwcij3ebvt.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/1a6eec66-b968-4323-aa5b-297fb63b5db6.jpeg",
+      "PackagePath": "staticwebassets/images/1a6eec66-b968-4323-aa5b-297fb63b5db6.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/3d12b9bd-9e86-45f1-8384-5a4dd26aabea.jpeg",
+      "PackagePath": "staticwebassets/images/3d12b9bd-9e86-45f1-8384-5a4dd26aabea.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/48518a83-9181-442d-b7d7-a6e630b30c98.jpeg",
+      "PackagePath": "staticwebassets/images/48518a83-9181-442d-b7d7-a6e630b30c98.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/4dc1c265-5a86-4a86-9cc6-f1e162959954.png",
+      "PackagePath": "staticwebassets/images/4dc1c265-5a86-4a86-9cc6-f1e162959954.png"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/89c7b040-a854-4aaf-b107-908f07590e8a.jpeg",
+      "PackagePath": "staticwebassets/images/89c7b040-a854-4aaf-b107-908f07590e8a.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/931e8128-78cb-4d72-9385-e504e2e2257f.jpeg",
+      "PackagePath": "staticwebassets/images/931e8128-78cb-4d72-9385-e504e2e2257f.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/9e72aeee-9f81-4dfe-9ef0-7274e26da20d.jpeg",
+      "PackagePath": "staticwebassets/images/9e72aeee-9f81-4dfe-9ef0-7274e26da20d.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/airfryer.jpeg",
+      "PackagePath": "staticwebassets/images/airfryer.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/asustuf.jpeg",
+      "PackagePath": "staticwebassets/images/asustuf.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/bcfa2dbb-04cc-4a4b-8246-d185bdcbb525.jpeg",
+      "PackagePath": "staticwebassets/images/bcfa2dbb-04cc-4a4b-8246-d185bdcbb525.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/d639885a-e2fe-4464-9b0a-fb715fa217e3.jpeg",
+      "PackagePath": "staticwebassets/images/d639885a-e2fe-4464-9b0a-fb715fa217e3.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/fc606561-3324-44e7-9da1-087e93d015cc.jpeg",
+      "PackagePath": "staticwebassets/images/fc606561-3324-44e7-9da1-087e93d015cc.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/harrypotter.jpeg",
+      "PackagePath": "staticwebassets/images/harrypotter.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/hoodie.jpeg",
+      "PackagePath": "staticwebassets/images/hoodie.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/iphone16promax.jpeg",
+      "PackagePath": "staticwebassets/images/iphone16promax.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/macbookm4.jpeg",
+      "PackagePath": "staticwebassets/images/macbookm4.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/runningshoes.jpeg",
+      "PackagePath": "staticwebassets/images/runningshoes.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/s25ultra.jpeg",
+      "PackagePath": "staticwebassets/images/s25ultra.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/sportoutfit.jpeg",
+      "PackagePath": "staticwebassets/images/sportoutfit.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/theAlchemist.jpeg",
+      "PackagePath": "staticwebassets/images/theAlchemist.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/tshirt.jpeg",
+      "PackagePath": "staticwebassets/images/tshirt.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/images/vacuumcleaner.jpeg",
+      "PackagePath": "staticwebassets/images/vacuumcleaner.jpeg"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery/dist/jquery.slim.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery/dist/jquery.slim.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.min.js"
+    },
+    {
+      "Id": "/Users/assemelmeligy/Desktop/0-xCode/Dot_Net_Dev/Ecommerce/Ecommerce/wwwroot/lib/jquery/dist/jquery.slim.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.slim.min.map"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.Ecommerce.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.Ecommerce.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.Ecommerce.props",
+      "PackagePath": "build\\Ecommerce.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.Ecommerce.props",
+      "PackagePath": "buildMultiTargeting\\Ecommerce.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.Ecommerce.props",
+      "PackagePath": "buildTransitive\\Ecommerce.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

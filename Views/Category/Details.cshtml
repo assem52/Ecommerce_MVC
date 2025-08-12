@@ -1,0 +1,27 @@
+@model Category
+<h1>@Model.Name Category</h1>
+<p>@Model.Description</p>
+<div class="row">
+    <div class="col-md-12">
+        <h2>Products in this Category</h2>
+        <a action="Delete" class="btn btn-danger" asp-action="Delete" asp-route-id="@Model.Id">Delete Category</a>
+        @if (ViewBag.Products != null)
+        {
+            <ul class="list-group">
+                @foreach (var product in ViewBag.Products)
+                {
+                    <li class="list-group-item">
+                        <img src="@product.imagePath" alt="@product.Name" class="img-thumbnail" style="width: 100px; height: 100px;">
+                        <h5>@product.Name</h5>
+                        <p>@product.Description</p>
+                        <a class="btn btn-outline-primary" asp-action="Details" asp-controller="Product" asp-route-id="@product.Id">View Details</a>
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p>No products available in this category.</p>
+        }
+    </div>
+</div>

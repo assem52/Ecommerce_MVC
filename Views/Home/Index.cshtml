@@ -1,0 +1,35 @@
+﻿@model List<Product>
+
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-4">Welcome to Assem's Ecommerce Store!</h1>
+    <p class="lead">Discover the best deals on electronics, books, and more.</p>
+    <div class="my-4">
+        <a class="btn btn-primary btn-lg mx-2" asp-action="Index" asp-controller="Product">Shop Products</a>
+    </div>
+    <hr />
+</div>
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Featured Products</h2>
+    <div class="row justify-content-center">
+        @foreach (var product in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                      <img src="@product.imagePath" class="card-img-top" alt="@product.Name">
+                    <div class="card-body">
+                        <h5 class="card-title">@product.Name</h5>
+                        <p class="card-text">Price: $@product.Price</p>
+                        <p class="card-text">@product.Description</p>
+                        <p class="card-text">Category: @product.Category.Name</p>
+                        <a class="btn btn-outline-primary" asp-action="Details" asp-controller="Product" asp-route-id="@product.Id">View Details</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
